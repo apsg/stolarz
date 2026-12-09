@@ -61,7 +61,7 @@ jobs:
       - name: Composer and migrations
         uses: JimCronqvist/action-ssh@master
         with:
-          hosts: ${{ vars.USER }}@${{ vars.HOST }}:10229
+          hosts: ${{ vars.USERNAME }}@${{ vars.HOST }}:10229
           privateKey: ${{ secrets.KEY }}
           command: |
             cd ${{ vars.TARGET }}
