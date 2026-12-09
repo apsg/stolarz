@@ -10,6 +10,16 @@ const { scrollRef } = useScrollReveal();
         :ref="scrollRef"
         class="scroll-reveal bg-rings bg-white py-24"
     >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 bg-orange-600 text-white mb-3" style="padding: 10px 30px; font-size: 20px;">
+            <div class="px-4">
+                <a
+                    href="https://stolarzpj.pl/Regulamin_Konkursu_Stolarnia.pdf"
+                    target="_blank"
+                >
+                    Regulamin konkursu „10 LAT NASZEJ STOLARNI”
+                </a>
+            </div>
+        </div>
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 items-center gap-16 lg:grid-cols-2">
                 <div class="relative">
