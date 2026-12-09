@@ -31,12 +31,12 @@ import TimberFooter from '@/components/landing/TimberFooter.vue'
         <TimberAbout />
         <TimberFeatures />
         <TimberPortfolio />
-        <TimberPricing />
-        <TimberCraftsman />
-        <TimberTestimonials />
-        <TimberVideo />
+<!--        <TimberPricing />-->
+<!--        <TimberCraftsman />-->
+<!--        <TimberTestimonials />-->
+<!--        <TimberVideo />-->
         <TimberClients />
-        <TimberFaq />
+<!--        <TimberFaq />-->
         <TimberContact />
         <TimberFooter />
     </div>

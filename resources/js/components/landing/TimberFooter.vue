@@ -7,11 +7,10 @@ const { y } = useWindowScroll();
 const showScrollTop = computed(() => y.value > 500);
 
 const exploreLinks = [
-    { label: 'Home', href: '#' },
-    { label: 'About', href: '#about' },
-    { label: 'Blog', href: '#blog' },
-    { label: 'Store', href: '#store' },
-    { label: 'Contacts', href: '#contact' },
+    { label: 'Home', href: '/' },
+    { label: 'O nas', href: '/#about' },
+    { label: 'Galeria', href: '/galeria/kuchnie' },
+    { label: 'Kontakt', href: '/#contact' },
 ];
 
 function scrollToTop(): void {
@@ -35,16 +34,13 @@ function scrollToTop(): void {
                         DREWNIANE SCHODY I DRZWI
                     </p>
                     <p class="max-w-sm text-sm leading-relaxed text-white/70">
-                        We are a passionate team of craftsmen dedicated to creating beautiful,
-                        sustainable woodwork. From custom furniture to full construction projects,
-                        we bring the natural warmth of timber into every space.
                     </p>
                 </div>
 
                 <!-- Middle Column: Explore Links -->
                 <div>
                     <h3 class="font-timber mb-6 text-lg font-bold uppercase tracking-wider">
-                        Explore
+
                     </h3>
                     <ul class="space-y-3">
                         <li v-for="link in exploreLinks" :key="link.label">
@@ -61,30 +57,24 @@ function scrollToTop(): void {
                 <!-- Right Column: Contact Info -->
                 <div>
                     <h3 class="font-timber mb-6 text-lg font-bold uppercase tracking-wider">
-                        Contact Info
+                        Informacje kontaktowe
                     </h3>
                     <div class="space-y-4 text-sm text-white/70">
                         <div>
                             <p class="text-xs font-bold uppercase tracking-wider text-timber-terracotta mb-1">
-                                CENTRAL OFFICE:
+                                STOLARNIA:
                             </p>
-                            <p>123 Wood Lane, Forest City</p>
+                            <p>Sportowa 24, 86-141 Lniano</p>
                         </div>
                         <div>
                             <p class="text-xs font-bold uppercase tracking-wider text-timber-terracotta mb-1">
-                                PHONES:
+                                TELEFON:
                             </p>
                             <a
-                                href="tel:+15551234567"
+                                href="tel:+48664014532"
                                 class="block transition-colors duration-200 hover:text-timber-orange"
                             >
-                                +1 (555) 123-4567
-                            </a>
-                            <a
-                                href="tel:+15559876543"
-                                class="block transition-colors duration-200 hover:text-timber-orange"
-                            >
-                                +1 (555) 987-6543
+                                664 014 532
                             </a>
                         </div>
                     </div>

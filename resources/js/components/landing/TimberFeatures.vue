@@ -1,9 +1,6 @@
 <script setup lang="ts">
 const features = [
-    {
-        title: 'LITE DREWNO DĘBOWE',
-        description: 'Używamy wyłącznie naturalnego drewna dębowego w klasach rustic oraz A/B – pięknego i trwałego.',
-    },
+
     {
         title: 'KONTROLA JAKOŚCI',
         description: 'Każdy element przechodzi dokładną kontrolę – od wyboru drewna po końcowe lakierowanie.',

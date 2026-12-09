@@ -24,7 +24,7 @@ const { scrollRef } = useScrollReveal();
 
                 <div>
                     <p
-                        class="text-timber-terracotta mb-3 text-sm font-semibold tracking-wider uppercase"
+                        class="mb-3 text-sm font-semibold tracking-wider text-timber-terracotta uppercase"
                     >
                         O NASZEJ FIRMIE
                     </p>
@@ -34,16 +34,11 @@ const { scrollRef } = useScrollReveal();
                         PRACOWNIA STOLARSKA Z WIELOLETNIM DOŚWIADCZENIEM
                     </h2>
                     <p class="mb-8 leading-relaxed text-timber-charcoal/70">
-                        With over 16 years of dedication to the art of
-                        woodworking, our team has built a reputation for
-                        excellence that spans generations. We combine
-                        traditional craftsmanship with modern techniques to
-                        create timeless pieces that tell a story. Every project
-                        we undertake reflects our unwavering commitment to
-                        quality, sustainability, and the natural beauty of wood.
-                        From bespoke furniture to architectural installations,
-                        we transform raw timber into works of art that stand the
-                        test of time.
+                        Od lat tworzymy schody, drzwi i meble na wymiar, łącząc
+                        tradycyjne rzemiosło z nowoczesnymi rozwiązaniami. Każdy
+                        projekt wykonujemy z dbałością o jakość, trwałość i
+                        naturalne piękno drewna. Tworzymy z myślą o wnętrzach,
+                        które zachwycają przez lata.
                     </p>
 
                     <div class="grid grid-cols-2 gap-4">

@@ -4,8 +4,8 @@ import { useScrollReveal } from '@/composables/useScrollReveal'
 const { scrollRef } = useScrollReveal()
 
 const stats = [
-    { value: '467+', label: 'Obserwujących na Facebooku' },
-    { value: '10+', label: 'Lat doświadczenia' },
+    { value: '507+', label: 'Obserwujących na Facebooku' },
+    { value: '20+', label: 'Lat doświadczenia' },
     { value: '100+', label: 'Zrealizowanych projektów' },
     { value: '100%', label: 'Zadowolonych klientów' },
 ]
