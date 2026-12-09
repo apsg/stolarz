@@ -80,13 +80,6 @@ function scrollToTop(): void {
                     </div>
                 </div>
             </div>
-
-            <!-- Bottom Bar -->
-            <div class="mt-12 border-t border-white/10 pt-8 text-center">
-                <p class="text-sm text-white/50">
-                    &copy; 2026 Lumbert. All rights reserved.
-                </p>
-            </div>
         </div>
     </footer>
 
