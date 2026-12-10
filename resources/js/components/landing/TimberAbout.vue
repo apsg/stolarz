@@ -10,7 +10,10 @@ const { scrollRef } = useScrollReveal();
         :ref="scrollRef"
         class="scroll-reveal bg-rings bg-white py-24"
     >
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 bg-orange-600 text-white mb-3" style="padding: 10px 30px; font-size: 20px;">
+        <div
+            class="mx-auto mb-3 max-w-7xl bg-orange-600 px-4 text-white sm:px-6 lg:px-8"
+            style="padding: 10px 30px; font-size: 20px"
+        >
             <div class="px-4">
                 <a
                     href="https://stolarzpj.pl/Regulamin_Konkursu_Stolarnia.pdf"
@@ -43,12 +46,38 @@ const { scrollRef } = useScrollReveal();
                     >
                         PRACOWNIA STOLARSKA Z WIELOLETNIM DOŚWIADCZENIEM
                     </h2>
+                    <p class="mb-1 leading-relaxed text-timber-charcoal/70">
+                        Wszystko zaczęło się w 1965 roku od pasji jednego
+                        człowieka – naszego taty, Henryka Jędrzejewskiego. To
+                        właśnie wtedy zdał on egzamin czeladniczy i oficjalnie
+                        został stolarzem. Przez lata zdobywał cenne
+                        doświadczenie w fabryce mebli w Maksymilianowie, by w
+                        1982 roku podjąć odważną decyzję o otwarciu własnego
+                        zakładu. Miłość do drewna okazała się zaraźliwa – w 1989
+                        roku egzamin zdał również mój brat Wojciech własną
+                        działalność stolarską założył w roku 2000.
+                    </p>
+                    <p class="mb-1 leading-relaxed text-timber-charcoal/70">
+                        A ja? W młodości powtarzałem, że na pewno nie zostanę
+                        stolarzem. Życie napisało jednak własny scenariusz i w
+                        2002roku zdalem również egzaminy czeladnicze a w 2016
+                        roku powołałem do życia firmę Schody i
+                        drzwiJędrzejewski. Przez te wszystkie dekady nasze drogi
+                        nieustannie się przeplatały – współpracowaliśmy,
+                        wspieraliśmy się i niejednokrotnie ramię w ramię
+                        realizowaliśmy wspólne projekty. W 2007 roku brat wpadł
+                        na pomysł, by zagospodarować powstające u nas trociny i
+                        rozpoczął produkcję pelletu. Biznes ten rozwinął się na
+                        tyle dynamicznie, że w 2020 roku postawił nowoczesną
+                        halę i w pełni poświęcił się tej branży.
+                    </p>
                     <p class="mb-8 leading-relaxed text-timber-charcoal/70">
-                        Od lat tworzymy schody, drzwi i meble na wymiar, łącząc
-                        tradycyjne rzemiosło z nowoczesnymi rozwiązaniami. Każdy
-                        projekt wykonujemy z dbałością o jakość, trwałość i
-                        naturalne piękno drewna. Tworzymy z myślą o wnętrzach,
-                        które zachwycają przez lata.
+                        My pozostaliśmy w miejscu, w którym wszystko się
+                        zaczęło. Z szacunkiem do rodzinnej tradycji i
+                        rzemieślniczego kunsztu, ale z głową pełną nowych
+                        pomysłów – nieustannie modernizujemy nasz zakład, by
+                        łączyć wielopokoleniowe doświadczenie z najnowszymi
+                        trendami w stolarstwie.
                     </p>
 
                     <div class="grid grid-cols-2 gap-4">
