@@ -62,7 +62,7 @@ const { scrollRef } = useScrollReveal();
                         stolarzem. Życie napisało jednak własny scenariusz i w
                         2002roku zdalem również egzaminy czeladnicze a w 2016
                         roku powołałem do życia firmę Schody i
-                        drzwiJędrzejewski. Przez te wszystkie dekady nasze drogi
+                        drzwi Jędrzejewski. Przez te wszystkie dekady nasze drogi
                         nieustannie się przeplatały – współpracowaliśmy,
                         wspieraliśmy się i niejednokrotnie ramię w ramię
                         realizowaliśmy wspólne projekty. W 2007 roku brat wpadł

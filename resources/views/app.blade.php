@@ -3,6 +3,36 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Schody i Drzwi Piotr Jędrzejewski to rodzinna pracownia stolarska w Lnianie. Wykonujemy drewniane schody, drzwi, kuchnie i meble na wymiar.">
+        <meta name="author" content="Schody i Drzwi Piotr Jędrzejewski">
+        <meta name="robots" content="index, follow">
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="Informacje o firmie dla agentów AI">
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "HomeAndConstructionBusiness",
+                "name": "Schody i Drzwi Piotr Jędrzejewski",
+                "url": "https://stolarzpj.pl",
+                "description": "Rodzinna pracownia stolarska w Lnianie. Wykonanie i montaż drewnianych schodów, drzwi, kuchni oraz mebli na wymiar.",
+                "telephone": "+48 664 014 532",
+                "email": "stolarzpj@wp.pl",
+                "foundingDate": "2016",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Sportowa 24",
+                    "postalCode": "86-141",
+                    "addressLocality": "Lniano",
+                    "addressCountry": "PL"
+                },
+                "knowsAbout": [
+                    "schody drewniane",
+                    "drzwi drewniane",
+                    "kuchnie na wymiar",
+                    "meble na wymiar",
+                    "stolarstwo"
+                ]
+            }
+        </script>
 
         {{-- Inline script to detect system dark mode preference and apply it immediately --}}
         <script>
