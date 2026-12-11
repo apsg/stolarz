@@ -9,7 +9,7 @@
         <link rel="alternate" type="text/plain" href="/llms.txt" title="Informacje o firmie dla agentów AI">
         <script type="application/ld+json">
             {
-                "@context": "https://schema.org",
+                "@@context": "https://schema.org",
                 "@type": "HomeAndConstructionBusiness",
                 "name": "Schody i Drzwi Piotr Jędrzejewski",
                 "url": "https://stolarzpj.pl",
